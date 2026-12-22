@@ -1,0 +1,15 @@
+node_modules/
+.venv/
+work/
+out/
+raw/
+public/reels/
+src/reels/*/
+__pycache__/
+*.pyc
+*.log
+out.*.txt
+*repair*.txt
+.DS_Store
+Thumbs.db
+

@@ -1,0 +1,43 @@
+{
+  "slug": "example",
+  "title": "Example 9:16 AI Edit Plan",
+  "aspect": "9:16",
+  "fps": 60,
+  "durationSec": 6.0,
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0.0,
+      "end": 1.8,
+      "type": "face",
+      "kind": "wide",
+      "overlays": [
+        { "type": "caption", "text": "Stop editing videos manually", "highlight": "manually", "inAt": 0.1 }
+      ]
+    },
+    {
+      "id": "S02",
+      "start": 1.8,
+      "end": 3.8,
+      "type": "image",
+      "src": "reels/reel1/stills/altnews.png",
+      "mode": "card",
+      "zoomTo": 1.08,
+      "caption": "Real proof on screen",
+      "glitch": true,
+      "overlays": [
+        { "type": "caption", "text": "Use any AI edit plan", "highlight": "AI", "inAt": 1.9 }
+      ]
+    },
+    {
+      "id": "S03",
+      "start": 3.8,
+      "end": 6.0,
+      "type": "face",
+      "kind": "punch",
+      "overlays": [
+        { "type": "centerWord", "text": "FAST", "inAt": 4.2 }
+      ]
+    }
+  ]
+}
